@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Rifa AirFryer o $600K! | Lotería Cruz Roja</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🏆 ¡Gran Rifa! AirFryer o $600.000 COP 💰</h1>
+        <p>Juega con las últimas dos cifras de la **Lotería de la Cruz Roja**</p>
+    </header>
+
+    <section id="countdown-section">
+        <h2>⏱️ Faltan: <span id="countdown"></span></h2>
+        <p>Fecha del Sorteo: **Sábado 16 de Diciembre**</p>
+    </section>
+
+    <section id="numbers-section">
+        <h2>🔢 Elige tu Número de la Suerte (00 al 99)</h2>
+        <p>Los números **VERDES** están disponibles. Reserva el tuyo de inmediato.</p>
+        <div id="numbers-grid">
+            </div>
+    </section>
+
+    <section id="form-section">
+        <h2>📝 Reserva tu Número</h2>
+        <form id="reservation-form">
+            <label for="full_name">Nombre Completo:</label>
+            <input type="text" id="full_name" name="full_name" required>
+
+            <label for="id_card">Cédula de Ciudadanía:</label>
+            <input type="text" id="id_card" name="id_card" required>
+
+            <label for="chosen_number">Número Elegido (Ej: 05):</label>
+            <input type="number" id="chosen_number" name="chosen_number" min="0" max="99" placeholder="00 a 99" required>
+
+            <button type="submit" id="reserve-btn">1. Reservar y Proceder al Pago</button>
+        </form>
+    </section>
+
+    <section id="payment-section">
+        <h2>💳 Proceso de Pago</h2>
+        <p>El valor de la boleta es de **[INGRESA AQUÍ EL VALOR]** COP.</p>
+        <p>Copia el número y realiza tu pago por **Nequi**:</p>
+        
+        <div class="nequi-info">
+            <span id="nequi-number">311 2942490</span>
+            <button onclick="copyNequiNumber()">Copiar Número</button>
+        </div>
+
+        <p class="step-two">2. Una vez pagues, haz clic en el botón de abajo:</p>
+        <button id="whatsapp-btn">👉 3. Enviar Comprobante (WhatsApp)</button>
+    </section>
+
+    <section id="ticket-modal" class="hidden">
+        <div class="ticket-content">
+            <h3>🎟️ Tu Mini-Ticket de Reserva 🎟️</h3>
+            <p><strong>¡Número Reservado Exitosamente!</strong></p>
+            <p>Número: <strong id="ticket-number"></strong></p>
+            <p>Nombre: <span id="ticket-name"></span></p>
+            <p>Cédula: <span id="ticket-id"></span></p>
+            <p>Sorteo: Lotería Cruz Roja, 16 Diciembre</p>
+            <button onclick="window.print()">Imprimir Ticket</button>
+            <button onclick="document.getElementById('ticket-modal').classList.add('hidden')">Cerrar</button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

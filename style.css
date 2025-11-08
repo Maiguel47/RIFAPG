@@ -1,0 +1,210 @@
+/* Base y Tipografía */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f6;
+    color: #333;
+    text-align: center;
+}
+
+header {
+    background-color: #e53935; /* Rojo de la Cruz Roja */
+    color: white;
+    padding: 20px 10px;
+}
+
+h1 { margin-bottom: 5px; }
+p { font-size: 1.1em; }
+
+section {
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 800px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Contador */
+#countdown-section h2 {
+    color: #00897b; /* Verde turquesa */
+    font-size: 1.8em;
+}
+
+#countdown {
+    font-size: 2.5em;
+    font-weight: bold;
+    color: #e53935;
+}
+
+/* Grilla de Números */
+#numbers-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 5px;
+    margin-top: 15px;
+}
+
+.number-cell {
+    width: 35px;
+    height: 35px;
+    line-height: 35px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    user-select: none;
+    font-size: 0.9em;
+}
+
+.available {
+    background-color: #00c853; /* Verde disponible */
+    color: white;
+}
+
+.reserved {
+    background-color: #bdbdbd; /* Gris reservado */
+    color: #616161;
+    cursor: default;
+    opacity: 0.6;
+}
+
+/* Formulario */
+#reservation-form label {
+    display: block;
+    text-align: left;
+    margin: 10px 0 5px;
+    font-weight: bold;
+}
+
+#reservation-form input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+#reserve-btn {
+    background-color: #ff9800; /* Naranja para la acción */
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.1em;
+    transition: background-color 0.3s;
+    width: 100%;
+}
+
+#reserve-btn:hover {
+    background-color: #fb8c00;
+}
+
+/* Pago */
+.nequi-info {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    align-items: center;
+    margin: 15px 0;
+}
+
+#nequi-number {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #e53935;
+}
+
+.nequi-info button {
+    background-color: #00897b;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#whatsapp-btn {
+    background-color: #25d366; /* Verde WhatsApp */
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.step-two {
+    font-weight: bold;
+    color: #e53935;
+}
+
+/* Modal Ticket */
+.hidden {
+    display: none !important;
+}
+
+#ticket-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.ticket-content {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 400px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    text-align: left;
+}
+
+.ticket-content h3 {
+    text-align: center;
+    color: #00897b;
+    border-bottom: 2px solid #e0e0e0;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.ticket-content button {
+    margin-top: 15px;
+    padding: 10px;
+    width: 100%;
+    background-color: #3f51b5;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.ticket-content button:last-child {
+    background-color: #e53935;
+    margin-top: 5px;
+}
+
+/* Media Query para responsividad */
+@media (max-width: 600px) {
+    #numbers-grid {
+        gap: 3px;
+    }
+    .number-cell {
+        width: 30px;
+        height: 30px;
+        line-height: 30px;
+    }
+}
